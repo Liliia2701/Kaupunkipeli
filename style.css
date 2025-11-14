@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ecf7dc;
+    background: url('val.gif') no-repeat center center;
+    background-size: cover; 
+
+    margin: 0;
+}
+
+form {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #babbb9;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color:#babbb9;
+}
+
+select {
+    padding: 5px;
+    font-size: 14px;
+    margin-left: 10px;
+}
+.back-btn {
+    position: fixed;       /* fixed position */
+    top: 20px;          /* 20px from bottom */
+    left: 20px;            /* 20px from left */
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color: #babbb9;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.back-btn:hover {
+    background-color: #a9aaa8;
+    cursor: pointer;
+}
+ul li a {
+    display: inline-block;          /* Make it box-like */
+    padding: 10px 20px;             /* Button padding */
+    background-color: #babbb9;      /* Blue background */
+    color: white;                   /* White text */
+    text-decoration: none;          /* Remove underline */
+    border-radius: 5px;             /* Rounded corners */
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+  }
+  
+  ul li a:hover {
+    background-color: #babbb9;      /* Darker blue on hover */
+    cursor: pointer;
+  }
+  
